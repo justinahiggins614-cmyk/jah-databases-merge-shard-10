@@ -1,0 +1,16 @@
+Signature Welding & Hot Work Safety Gate — public database
+12 stored records
+Hot-work structure fires 2017-2021
+Earlier NFPA period, do not merge
+Construction/renovation share
+35-foot rule and fire watch
+Prohibited situations
+Empty containers kill
+Oxygen is not air
+Welding fume Group 1
+Ventilation numbers
+Eye injuries
+Spark detection is weak
+NASA/ORNL weld NDE
+Records JSON: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-10/data/shard-003.json
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,16 @@
+Signature Welding & Hot Work Safety Gate — Signature database
+12 stored records
+Gate outside the model
+Permit and designated area first
+35-foot sweep in code
+Human fire watch, camera never replaces
+Containers treated as loaded
+Atmosphere tested, oxygen never for cleaning
+Fume controlled at the arc
+Eyes, skin, bystanders
+Cylinders, cables, equipment
+Fresh own-site audit
+Honest claim + pressure invariance
+Namespace isolation + plain audit
+Records JSON: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-10/data/shard-003.json
+Works by Anonymous of Peace. Free to use, no payment needed.

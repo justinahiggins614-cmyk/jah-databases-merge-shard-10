@@ -1,0 +1,24 @@
+Wifi Queue Prio Simulator — public database
+20 stored records
+Wi Fi Queue PRIO Simulator - definition and scope
+Wi Fi Queue PRIO Simulator - inputs and outputs
+Wi Fi Queue PRIO Simulator - core algorithm
+Wi Fi Queue PRIO Simulator - data structures
+Wi Fi Queue PRIO Simulator - interfaces and protocols
+Wi Fi Queue PRIO Simulator - deterministic test
+Wi Fi Queue PRIO Simulator - works-or-not criterion
+Wi Fi Queue PRIO Simulator - substitute simulator
+Wi Fi Queue PRIO Simulator - benchmark against plain baseline
+Wi Fi Queue PRIO Simulator - failure modes
+Wi Fi Queue PRIO Simulator - safety and boundaries
+Wi Fi Queue PRIO Simulator - accessibility plain version
+Wi Fi Queue PRIO Simulator - privacy design
+Wi Fi Queue PRIO Simulator - provenance and Signature ID
+Wi Fi Queue PRIO Simulator - generator option space
+Wi Fi Queue PRIO Simulator - website and AI behavior
+Wi Fi Queue PRIO Simulator - calculator design
+Wi Fi Queue PRIO Simulator - patent/spec draft points
+Wi Fi Queue PRIO Simulator - gap evidence in manifest
+Wi Fi Queue PRIO Simulator - hourly expansion next step
+Records JSON: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-10/data/shard-002.json
+Works by Anonymous of Peace. Free to use, no payment needed.

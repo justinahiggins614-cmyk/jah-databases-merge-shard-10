@@ -1,0 +1,7 @@
+Wifi Queue Fq Pie Simulator
+Package: all-types
+generated design study, labeled generated; synthetic records only
+Public database: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-10/db/all-types-2464-wifi-queue-fq-pie-simulator/
+Signature database: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-10/db/all-types-2464-wifi-queue-fq-pie-simulator-signature/
+Generator: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-10/gen/all-types-2464-wifi-queue-fq-pie-simulator/
+Works by Anonymous of Peace. Free to use, no payment needed.

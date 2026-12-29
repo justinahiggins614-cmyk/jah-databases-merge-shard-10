@@ -1,0 +1,24 @@
+Wifi Queue Fq Codel Simulator — public database
+20 stored records
+Wi Fi Queue FQ CODEL Simulator - definition and scope
+Wi Fi Queue FQ CODEL Simulator - inputs and outputs
+Wi Fi Queue FQ CODEL Simulator - core algorithm
+Wi Fi Queue FQ CODEL Simulator - data structures
+Wi Fi Queue FQ CODEL Simulator - interfaces and protocols
+Wi Fi Queue FQ CODEL Simulator - deterministic test
+Wi Fi Queue FQ CODEL Simulator - works-or-not criterion
+Wi Fi Queue FQ CODEL Simulator - substitute simulator
+Wi Fi Queue FQ CODEL Simulator - benchmark against plain baseline
+Wi Fi Queue FQ CODEL Simulator - failure modes
+Wi Fi Queue FQ CODEL Simulator - safety and boundaries
+Wi Fi Queue FQ CODEL Simulator - accessibility plain version
+Wi Fi Queue FQ CODEL Simulator - privacy design
+Wi Fi Queue FQ CODEL Simulator - provenance and Signature ID
+Wi Fi Queue FQ CODEL Simulator - generator option space
+Wi Fi Queue FQ CODEL Simulator - website and AI behavior
+Wi Fi Queue FQ CODEL Simulator - calculator design
+Wi Fi Queue FQ CODEL Simulator - patent/spec draft points
+Wi Fi Queue FQ CODEL Simulator - gap evidence in manifest
+Wi Fi Queue FQ CODEL Simulator - hourly expansion next step
+Records JSON: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-10/data/shard-002.json
+Works by Anonymous of Peace. Free to use, no payment needed.

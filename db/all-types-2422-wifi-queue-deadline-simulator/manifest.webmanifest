@@ -1,0 +1,8 @@
+{
+ "name": "Wifi Queue Deadline Simulator public",
+ "short_name": "all-types-2422-wifi-queue-deadline-simul",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

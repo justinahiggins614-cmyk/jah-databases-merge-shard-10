@@ -1,0 +1,7 @@
+Open Library Pharmacology Works
+Package: superset-harvest
+harvested metadata stored; dataset files referenced at source, not held; platform totals referenced, not held
+Public database: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-10/db/openlibrary-subjects-pharmacology/
+Signature database: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-10/db/openlibrary-subjects-pharmacology-signature/
+Generator: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-10/gen/openlibrary-subjects-pharmacology/
+Works by Anonymous of Peace. Free to use, no payment needed.

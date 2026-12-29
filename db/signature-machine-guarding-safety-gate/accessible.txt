@@ -1,0 +1,16 @@
+Signature Machine Guarding Safety Gate — public database
+12 stored records
+Injury estimate, long-cited
+Amputations 2018
+General rule 1910.212
+Citations persist in Top 10
+Why guards come off
+Interlock defeat is common
+Motivation to defeat
+Safety distance formula
+Stop time must be measured
+Camera is not a guard
+Camera sampling vs machine stop
+Vision deployment failure modes
+Records JSON: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-10/data/shard-003.json
+Works by Anonymous of Peace. Free to use, no payment needed.

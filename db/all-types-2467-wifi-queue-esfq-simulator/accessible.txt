@@ -1,0 +1,24 @@
+Wifi Queue Esfq Simulator — public database
+20 stored records
+Wi Fi Queue ESFQ Simulator - definition and scope
+Wi Fi Queue ESFQ Simulator - inputs and outputs
+Wi Fi Queue ESFQ Simulator - core algorithm
+Wi Fi Queue ESFQ Simulator - data structures
+Wi Fi Queue ESFQ Simulator - interfaces and protocols
+Wi Fi Queue ESFQ Simulator - deterministic test
+Wi Fi Queue ESFQ Simulator - works-or-not criterion
+Wi Fi Queue ESFQ Simulator - substitute simulator
+Wi Fi Queue ESFQ Simulator - benchmark against plain baseline
+Wi Fi Queue ESFQ Simulator - failure modes
+Wi Fi Queue ESFQ Simulator - safety and boundaries
+Wi Fi Queue ESFQ Simulator - accessibility plain version
+Wi Fi Queue ESFQ Simulator - privacy design
+Wi Fi Queue ESFQ Simulator - provenance and Signature ID
+Wi Fi Queue ESFQ Simulator - generator option space
+Wi Fi Queue ESFQ Simulator - website and AI behavior
+Wi Fi Queue ESFQ Simulator - calculator design
+Wi Fi Queue ESFQ Simulator - patent/spec draft points
+Wi Fi Queue ESFQ Simulator - gap evidence in manifest
+Wi Fi Queue ESFQ Simulator - hourly expansion next step
+Records JSON: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-10/data/shard-002.json
+Works by Anonymous of Peace. Free to use, no payment needed.

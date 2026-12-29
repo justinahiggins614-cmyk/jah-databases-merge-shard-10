@@ -1,0 +1,29 @@
+Open Library Pharmacology Works — public database
+25 stored records
+Collected papers
+Galen On the natural faculties
+Pharmacopoeia Collegii Regalis Medicorum Londinensis
+Handbook of Pharmaceutical Manufacturing Formulations, Third Edition
+Therapeutics
+Child development
+Handbook of Pharmaceutical Excipients
+CRC Handbook of Chromatography
+Annual Review of Pharmacology and Toxicology
+Side Effects of Drugs Annual
+A text-book of pharmacology, therapeutics and materia medica
+Reviews of Physiology, Biochemistry and Pharmacology
+Blood transfusion in clinical medicine
+Intravenous medications
+Medicines, their use and mode of administration: Including a Complete Conspectus of the Three ..
+Successful Drug Discovery
+Annual reports in medicinal chemistry
+Engineering Tools for Environmental Risk Management
+Drugs and the human body
+A primer of drug action
+Dosage calculations
+Clinical drug therapy
+Symptoms in the pharmacy
+Side Effects of Drugs Annual
+Pharmacoepidemiology
+Records JSON: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-10/data/shard-003.json
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,7 @@
+Wifi Queue Contention Simulator
+Package: all-types
+generated design study, labeled generated; synthetic records only
+Public database: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-10/db/all-types-2439-wifi-queue-contention-simulator/
+Signature database: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-10/db/all-types-2439-wifi-queue-contention-simulator-signature/
+Generator: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-10/gen/all-types-2439-wifi-queue-contention-simulator/
+Works by Anonymous of Peace. Free to use, no payment needed.

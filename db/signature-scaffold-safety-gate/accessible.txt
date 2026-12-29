@@ -1,0 +1,16 @@
+Signature Scaffold Safety Gate — public database
+12 stored records
+Workers on scaffolds
+Injuries and deaths estimate
+Fatal falls from scaffolds 2011-2014
+Fatal falls from scaffolding 2020
+Construction share
+Three causes 72%
+Citations
+Capacity rules
+Platform rules
+Fall protection and inspection
+Mobile scaffold vision study
+Completeness detection limits
+Records JSON: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-10/data/shard-003.json
+Works by Anonymous of Peace. Free to use, no payment needed.

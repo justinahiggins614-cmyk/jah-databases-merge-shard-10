@@ -1,0 +1,15 @@
+{
+ "slug": "openlibrary-subjects-astrobiology-signature",
+ "set_slug": "openlibrary-subjects-astrobiology",
+ "edition": "Signature",
+ "package": "superset-harvest",
+ "record_count": 25,
+ "label": "harvested metadata stored; dataset files referenced at source, not held; platform totals referenced, not held",
+ "data_shard": "data/shard-003.json",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-10/db/openlibrary-subjects-astrobiology-signature/",
+ "url_2_0": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-10/db/openlibrary-subjects-astrobiology-signature/v2/",
+ "url_phone": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-10/db/openlibrary-subjects-astrobiology-signature/phone/",
+ "url_db_ai": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-10/db/openlibrary-subjects-astrobiology-signature/ai/",
+ "url_generator": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-10/gen/openlibrary-subjects-astrobiology/",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

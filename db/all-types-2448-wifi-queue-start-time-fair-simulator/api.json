@@ -1,0 +1,15 @@
+{
+ "slug": "all-types-2448-wifi-queue-start-time-fair-simulator",
+ "set_slug": "all-types-2448-wifi-queue-start-time-fair-simulator",
+ "edition": "public",
+ "package": "all-types",
+ "record_count": 20,
+ "label": "generated design study, labeled generated; synthetic records only",
+ "data_shard": "data/shard-001.json",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-10/db/all-types-2448-wifi-queue-start-time-fair-simulator/",
+ "url_2_0": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-10/db/all-types-2448-wifi-queue-start-time-fair-simulator/v2/",
+ "url_phone": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-10/db/all-types-2448-wifi-queue-start-time-fair-simulator/phone/",
+ "url_db_ai": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-10/db/all-types-2448-wifi-queue-start-time-fair-simulator/ai/",
+ "url_generator": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-10/gen/all-types-2448-wifi-queue-start-time-fair-simulator/",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

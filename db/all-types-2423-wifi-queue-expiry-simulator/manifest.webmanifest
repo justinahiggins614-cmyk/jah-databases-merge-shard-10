@@ -1,0 +1,8 @@
+{
+ "name": "Wifi Queue Expiry Simulator public",
+ "short_name": "all-types-2423-wifi-queue-expiry-simulat",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

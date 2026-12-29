@@ -1,0 +1,24 @@
+Wifi Queue Pie Simulator — public database
+20 stored records
+Wi Fi Queue PIE Simulator - definition and scope
+Wi Fi Queue PIE Simulator - inputs and outputs
+Wi Fi Queue PIE Simulator - core algorithm
+Wi Fi Queue PIE Simulator - data structures
+Wi Fi Queue PIE Simulator - interfaces and protocols
+Wi Fi Queue PIE Simulator - deterministic test
+Wi Fi Queue PIE Simulator - works-or-not criterion
+Wi Fi Queue PIE Simulator - substitute simulator
+Wi Fi Queue PIE Simulator - benchmark against plain baseline
+Wi Fi Queue PIE Simulator - failure modes
+Wi Fi Queue PIE Simulator - safety and boundaries
+Wi Fi Queue PIE Simulator - accessibility plain version
+Wi Fi Queue PIE Simulator - privacy design
+Wi Fi Queue PIE Simulator - provenance and Signature ID
+Wi Fi Queue PIE Simulator - generator option space
+Wi Fi Queue PIE Simulator - website and AI behavior
+Wi Fi Queue PIE Simulator - calculator design
+Wi Fi Queue PIE Simulator - patent/spec draft points
+Wi Fi Queue PIE Simulator - gap evidence in manifest
+Wi Fi Queue PIE Simulator - hourly expansion next step
+Records JSON: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-10/data/shard-002.json
+Works by Anonymous of Peace. Free to use, no payment needed.

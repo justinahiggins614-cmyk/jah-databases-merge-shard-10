@@ -1,0 +1,8 @@
+{
+ "name": "Wifi Queue Empty Simulator public",
+ "short_name": "all-types-2437-wifi-queue-empty-simulato",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

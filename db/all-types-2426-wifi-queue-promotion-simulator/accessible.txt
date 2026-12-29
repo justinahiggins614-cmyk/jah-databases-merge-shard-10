@@ -1,0 +1,24 @@
+Wifi Queue Promotion Simulator — public database
+20 stored records
+Wi Fi Queue Promotion Simulator - definition and scope
+Wi Fi Queue Promotion Simulator - inputs and outputs
+Wi Fi Queue Promotion Simulator - core algorithm
+Wi Fi Queue Promotion Simulator - data structures
+Wi Fi Queue Promotion Simulator - interfaces and protocols
+Wi Fi Queue Promotion Simulator - deterministic test
+Wi Fi Queue Promotion Simulator - works-or-not criterion
+Wi Fi Queue Promotion Simulator - substitute simulator
+Wi Fi Queue Promotion Simulator - benchmark against plain baseline
+Wi Fi Queue Promotion Simulator - failure modes
+Wi Fi Queue Promotion Simulator - safety and boundaries
+Wi Fi Queue Promotion Simulator - accessibility plain version
+Wi Fi Queue Promotion Simulator - privacy design
+Wi Fi Queue Promotion Simulator - provenance and Signature ID
+Wi Fi Queue Promotion Simulator - generator option space
+Wi Fi Queue Promotion Simulator - website and AI behavior
+Wi Fi Queue Promotion Simulator - calculator design
+Wi Fi Queue Promotion Simulator - patent/spec draft points
+Wi Fi Queue Promotion Simulator - gap evidence in manifest
+Wi Fi Queue Promotion Simulator - hourly expansion next step
+Records JSON: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-10/data/shard-000.json
+Works by Anonymous of Peace. Free to use, no payment needed.

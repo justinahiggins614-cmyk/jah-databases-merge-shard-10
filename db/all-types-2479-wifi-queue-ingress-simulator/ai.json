@@ -1,0 +1,6 @@
+{
+ "db": "all-types-2479-wifi-queue-ingress-simulator",
+ "kind": "on-device local retrieval over stored records; cloud not connected on static pages",
+ "data_shard": "data/shard-002.json",
+ "record_count": 20
+}

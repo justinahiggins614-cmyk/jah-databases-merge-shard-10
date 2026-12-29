@@ -1,0 +1,6 @@
+{
+ "db": "signature-scaffold-safety-gate",
+ "kind": "on-device local retrieval over stored records; cloud not connected on static pages",
+ "data_shard": "data/shard-003.json",
+ "record_count": 12
+}

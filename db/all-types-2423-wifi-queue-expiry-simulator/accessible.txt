@@ -1,0 +1,24 @@
+Wifi Queue Expiry Simulator — public database
+20 stored records
+Wi Fi Queue Expiry Simulator - definition and scope
+Wi Fi Queue Expiry Simulator - inputs and outputs
+Wi Fi Queue Expiry Simulator - core algorithm
+Wi Fi Queue Expiry Simulator - data structures
+Wi Fi Queue Expiry Simulator - interfaces and protocols
+Wi Fi Queue Expiry Simulator - deterministic test
+Wi Fi Queue Expiry Simulator - works-or-not criterion
+Wi Fi Queue Expiry Simulator - substitute simulator
+Wi Fi Queue Expiry Simulator - benchmark against plain baseline
+Wi Fi Queue Expiry Simulator - failure modes
+Wi Fi Queue Expiry Simulator - safety and boundaries
+Wi Fi Queue Expiry Simulator - accessibility plain version
+Wi Fi Queue Expiry Simulator - privacy design
+Wi Fi Queue Expiry Simulator - provenance and Signature ID
+Wi Fi Queue Expiry Simulator - generator option space
+Wi Fi Queue Expiry Simulator - website and AI behavior
+Wi Fi Queue Expiry Simulator - calculator design
+Wi Fi Queue Expiry Simulator - patent/spec draft points
+Wi Fi Queue Expiry Simulator - gap evidence in manifest
+Wi Fi Queue Expiry Simulator - hourly expansion next step
+Records JSON: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-10/data/shard-000.json
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,15 @@
+{
+ "slug": "openlibrary-subjects-limnology",
+ "set_slug": "openlibrary-subjects-limnology",
+ "edition": "public",
+ "package": "superset-harvest",
+ "record_count": 25,
+ "label": "harvested metadata stored; dataset files referenced at source, not held; platform totals referenced, not held",
+ "data_shard": "data/shard-003.json",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-10/db/openlibrary-subjects-limnology/",
+ "url_2_0": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-10/db/openlibrary-subjects-limnology/v2/",
+ "url_phone": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-10/db/openlibrary-subjects-limnology/phone/",
+ "url_db_ai": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-10/db/openlibrary-subjects-limnology/ai/",
+ "url_generator": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-10/gen/openlibrary-subjects-limnology/",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

@@ -1,0 +1,24 @@
+Wifi Queue Rotation Simulator — public database
+20 stored records
+Wi Fi Queue Rotation Simulator - definition and scope
+Wi Fi Queue Rotation Simulator - inputs and outputs
+Wi Fi Queue Rotation Simulator - core algorithm
+Wi Fi Queue Rotation Simulator - data structures
+Wi Fi Queue Rotation Simulator - interfaces and protocols
+Wi Fi Queue Rotation Simulator - deterministic test
+Wi Fi Queue Rotation Simulator - works-or-not criterion
+Wi Fi Queue Rotation Simulator - substitute simulator
+Wi Fi Queue Rotation Simulator - benchmark against plain baseline
+Wi Fi Queue Rotation Simulator - failure modes
+Wi Fi Queue Rotation Simulator - safety and boundaries
+Wi Fi Queue Rotation Simulator - accessibility plain version
+Wi Fi Queue Rotation Simulator - privacy design
+Wi Fi Queue Rotation Simulator - provenance and Signature ID
+Wi Fi Queue Rotation Simulator - generator option space
+Wi Fi Queue Rotation Simulator - website and AI behavior
+Wi Fi Queue Rotation Simulator - calculator design
+Wi Fi Queue Rotation Simulator - patent/spec draft points
+Wi Fi Queue Rotation Simulator - gap evidence in manifest
+Wi Fi Queue Rotation Simulator - hourly expansion next step
+Records JSON: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-10/data/shard-001.json
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,29 @@
+Open Library Astrobiology Works — Signature database
+25 stored records
+Trans-Neptunian objects and comets
+Lectures in astrobiology
+Water in the universe
+Astrobiology
+Intelligent life in the universe
+Ultraviolet radiation in the solar system
+Introduction to the basic concepts of modern physics
+The Earth as a distant planet
+Characterizing Stellar and Exoplanetary Environments
+Searching for Extraterrestrial Intelligence
+The Meaning of Liberty Beyond Earth
+The Twin Sister Planets Venus and Earth
+Highlights of Spanish Astrophysics V
+Cores to clusters
+The outer planets and their moons
+Cold Aqueous Planetary Geochemistry with FREZCHEM
+Habitability and cosmic catastrophes
+Micrometeorites and the Mysteries of Our Origins (Advances in Astrobiology and Biogeophysics)
+Engaging the cosmos
+Comets
+Natural selection and beyond
+Planets in binary star systems
+Life in the universe
+Planetary Systems Detection Formation And Habitability Of Extrasolar Planets
+Cosmic Biology How Life Could Evolve On Other Worlds
+Records JSON: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-10/data/shard-003.json
+Works by Anonymous of Peace. Free to use, no payment needed.

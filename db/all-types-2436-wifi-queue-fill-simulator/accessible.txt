@@ -1,0 +1,24 @@
+Wifi Queue Fill Simulator — public database
+20 stored records
+Wi Fi Queue Fill Simulator - definition and scope
+Wi Fi Queue Fill Simulator - inputs and outputs
+Wi Fi Queue Fill Simulator - core algorithm
+Wi Fi Queue Fill Simulator - data structures
+Wi Fi Queue Fill Simulator - interfaces and protocols
+Wi Fi Queue Fill Simulator - deterministic test
+Wi Fi Queue Fill Simulator - works-or-not criterion
+Wi Fi Queue Fill Simulator - substitute simulator
+Wi Fi Queue Fill Simulator - benchmark against plain baseline
+Wi Fi Queue Fill Simulator - failure modes
+Wi Fi Queue Fill Simulator - safety and boundaries
+Wi Fi Queue Fill Simulator - accessibility plain version
+Wi Fi Queue Fill Simulator - privacy design
+Wi Fi Queue Fill Simulator - provenance and Signature ID
+Wi Fi Queue Fill Simulator - generator option space
+Wi Fi Queue Fill Simulator - website and AI behavior
+Wi Fi Queue Fill Simulator - calculator design
+Wi Fi Queue Fill Simulator - patent/spec draft points
+Wi Fi Queue Fill Simulator - gap evidence in manifest
+Wi Fi Queue Fill Simulator - hourly expansion next step
+Records JSON: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-10/data/shard-000.json
+Works by Anonymous of Peace. Free to use, no payment needed.

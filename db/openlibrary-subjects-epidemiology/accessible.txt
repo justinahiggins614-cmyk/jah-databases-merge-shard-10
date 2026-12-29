@@ -1,0 +1,29 @@
+Open Library Epidemiology Works — public database
+25 stored records
+The history of the great plague in London in the year 1665
+Old Saint Paul's, a Tale of the Plague And the Fire
+The Arboviruses
+And the Band Played on
+Hippocrates
+Rats, lice and history
+How to read a paper
+The Hot Zone
+Health Care Needs Assessment
+President's Cancer Panel Meeting
+Nuclear health and safety
+Flu
+The AIDS epidemic in San Francisco
+On Sledge and Horseback to Outcast Siberian Lepers (Century Travellers)
+Pharmacoepidemiology
+Drugs in society
+Physical Activity and Health
+Sleep deprivation
+Plagues and Peoples
+Dopesick
+The coming plague
+Veterinary epidemiology
+Global health
+Quantitative methods for health research
+Hypertension in Pregnancy
+Records JSON: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-10/data/shard-003.json
+Works by Anonymous of Peace. Free to use, no payment needed.
